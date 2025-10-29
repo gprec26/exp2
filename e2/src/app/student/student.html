@@ -1,0 +1,12 @@
+<div class="form-container">
+  <img src="assets/student.png" alt="student" class="avatar">
+  <h2>Student Registration</h2>
+
+  <!-- ✅ Use (ngSubmit) to call the method -->
+  <form (ngSubmit)="registerStudent()" #studentForm="ngForm">
+    <input type="text" placeholder="Full Name" name="name" ngModel required />
+    <input type="email" placeholder="Email" name="email" ngModel required />
+    <input type="password" placeholder="Password" name="password" ngModel required />
+    <button type="submit">Register</button>
+  </form>
+</div>
